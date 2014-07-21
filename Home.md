@@ -1,4 +1,4 @@
-# Welcome to the Scholarship Application App wiki!
+# Scholarship Application App wiki!
 
 
 ## Toubleshooting
