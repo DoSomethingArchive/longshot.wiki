@@ -1,4 +1,6 @@
-The following details the tokens available for use in emails in Longshot. Admins can edit emails at `/admin/emails`. 
+The following details the tokens available for use in the body of emails in Longshot. Admins can edit emails at `/admin/emails`.
+
+These are for email bodies *only* and will not work in subject lines!
 
 **ALL EMAILS**
 
