@@ -1,6 +1,6 @@
 The following details the tokens available for use in the body of emails in Longshot. Admins can edit emails at `/admin/emails`.
 
-These are for both email bodies and subjects.
+These are for both email bodies and subjects. Please also note that the tokens are case-sensitive.
 
 **ALL EMAILS**
 
