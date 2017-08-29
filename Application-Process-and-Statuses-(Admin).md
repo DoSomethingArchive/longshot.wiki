@@ -1,4 +1,4 @@
-# Application Process:
+# Application Process
 
 1. **Account**
     - An applicant creates an account. This is where they enter their name, email address, and password.
