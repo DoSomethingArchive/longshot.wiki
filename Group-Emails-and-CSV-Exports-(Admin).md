@@ -1,3 +1,7 @@
+**Export title** is the title on the download button at `/admin/applications/export`. The send email button on that page will send the pre-written email to everyone in that csv. To write that email, head to `/admin/email` and scroll down to "Group Emails." There you will see the **group email titles** listed below and can write the subject and body of the emails. Both fields accept markdown. You may use tokens in these emails. To see which tokens you may use, look under "Group Emails" on [this page](https://github.com/DoSomething/longshot/wiki/Email-Tokens). Any tokens that say "if available" are not guaranteed to be available. To see if a particular email has the given token, download the csv and see if there is a column title that matches the token. If there is, it is available, if not, it is not. If you use an unavailable token, the token itself will appear in your email.
+
+***
+
 **Export title**: Submitted Apps, no completed recs
 
 **Group email title**: submitted_blank_rec 
@@ -14,90 +18,80 @@
 
 ***
 
-**Export title**: 
+**Export title**: Incomplete Apps
 
-**Group email title**: 
-incomplete_apps_query
+**Group email title**: incomplete_apps
 
-	Applicants who have started the application portion of the process, but have not submitted it yet.
-
-***
-
-**Export title**: 
-
-**Group email title**: 
-nominated_no_app_query
-
-	Nominees who have not started the application process at all.
+- Applicants who have started the application portion of the process, but have not submitted it yet.
 
 ***
 
-**Export title**: 
+**Export title**: Nominated, no app
 
-**Group email title**: 
-completed_apps_query
+**Group email title**: nominated_no_app
 
-	Applicants with an application status of completed.
-
-***
-
-**Export title**: 
-
-**Group email title**: 
-rec_requested_not_finished_query
-
-	Recommenders who have not filled out their recommendations yet. This is per application and includes the name of the applicant. Recommenders who have been requested by multiple applicants and not filled our any of their recommendations will appear on the list more than once, with each applicant.
+- Nominees who have not started the application process at all.
 
 ***
 
-**Export title**: 
+**Export title**: Completed Apps
 
-**Group email title**: 
-nominators_query
+**Group email title**: completed_apps
 
-	People who have nominated someone to apply for the scholarship. They will only appear on the list once, no matter how many people they nominated.
-
-***
-
-**Export title**: 
-
-**Group email title**: 
-nominees_query
-
-	People who have been nominated to apply for the scholarship. They will only appear on the list once, no matter how many people nominated them.
+- Applicants with an application status of completed.
 
 ***
 
-**Export title**: 
+**Export title**: Requested Recs, not complete
 
-**Group email title**: 
-recommenders_query
+**Group email title**: rec_requested_not_finished
 
-	People who have been asked to fill out recommendations. They will only appear on the list once, no matter how many applicants asked them for recommendations.
-
-***
-
-**Export title**: 
-
-**Group email title**: 
-completed_apps_by_first_and_email_query
-
-	First name and email address of applicants whose application is completed.
+- Recommenders who have not filled out their recommendations yet. This is per application and includes the name of the applicant. Recommenders who have been requested by multiple applicants and not filled our any of their recommendations will appear on the list more than once, with each applicant.
 
 ***
 
-**Export title**: 
+**Export title**: Nominators
 
-**Group email title**: 
-incomplete_apps_by_first_and_email_query
+**Group email title**: nominators
 
-	First name and last name of applicants with submitted but not completed applications.
+- People who have nominated someone to apply for the scholarship. They will only appear on the list once, no matter how many people they nominated.
 
 ***
 
-**Export title**: 
+**Export title**: Nominees
 
-**Group email title**: 
-yes_applicants_query
+**Group email title**: nominees
 
-	Name, gender, state, zip, race, activities, link to application of applicants rated "yes."
+- People who have been nominated to apply for the scholarship. They will only appear on the list once, no matter how many people nominated them.
+
+***
+
+**Export title**: Recommenders
+
+**Group email title**: recommenders
+
+- People who have been asked to fill out recommendations. They will only appear on the list once, no matter how many applicants asked them for recommendations.
+
+***
+
+**Export title**: Completed apps by first name and email
+
+**Group email title**: completed_apps_by_first_and_email
+
+- First name and email address of applicants whose application is completed.
+
+***
+
+**Export title**: Incomplete apps by first name and email
+
+**Group email title**: incomplete_apps_by_first_and_email
+
+- First name and last name of applicants with submitted but not completed applications.
+
+***
+
+**Export title**: Applications marked yes
+
+**Group email title**: yes_applicants
+
+- Name, gender, state, zip, race, activities, link to application of applicants rated "yes."
