@@ -1,7 +1,16 @@
-Admin Pages
+**Admin Pages**
 * Application
     * [General](https://github.com/DoSomething/longshot/wiki/General-Application-Information-(Admin))
     * [Applicant Flow](https://github.com/DoSomething/longshot/wiki/Applicant-Flow)
 * Scholarship Setup
     * [Helper Text](https://github.com/DoSomething/longshot/wiki/Editing-Helper-Text-on-the-Scholarship-(Admin))
-    * 
+* Data & Emails
+    * [Email Tokens](https://github.com/DoSomething/longshot/wiki/Email-Tokens)
+    * [Group Emails & Exports](https://github.com/DoSomething/longshot/wiki/Group-Emails-and-CSV-Exports-(Admin))
+* Users
+    * [Types of Users](https://github.com/DoSomething/longshot/wiki/Types-of-Users-(Admin))
+* Testing
+    * [Testing Environment](https://github.com/DoSomething/longshot/wiki/Viewing-the-Scholarship-App-for-Testing)
+
+**Technical Pages**
+* [Scholarship Launch & Close](https://github.com/DoSomething/longshot/wiki/Launching-&-Closing-Scholarships-(Technical-&-Administrative))
