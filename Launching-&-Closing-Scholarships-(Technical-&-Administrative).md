@@ -1,4 +1,4 @@
-Keep in mind that admins can always use the "whitelabel" link in #scholarships-app as a sandbox to make test and experiment with how things work.
+Keep in mind that admins can always use the "whitelabel" link in #scholarships-app as a sandbox to make test and experiment with how things work. Login instructions are in Lastpass under "Longshot Whitelabel"
 
 Steps to Launch:
 
