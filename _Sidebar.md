@@ -14,3 +14,4 @@
 
 **Technical Pages**
 * [Scholarship Launch & Close](https://github.com/DoSomething/longshot/wiki/Launching-&-Closing-Scholarships-(Technical-&-Administrative))
+* [Troubleshooting](https://github.com/DoSomething/longshot/wiki/Troubleshooting)
