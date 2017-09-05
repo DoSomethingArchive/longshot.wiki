@@ -13,5 +13,5 @@
     * [Testing Environment](https://github.com/DoSomething/longshot/wiki/Viewing-the-Scholarship-App-for-Testing)
 
 **Technical Pages**
-* [Scholarship Launch & Close](https://github.com/DoSomething/longshot/wiki/Launching-&-Closing-Scholarships-(Technical-&-Administrative))
+* [Scholarship Launch & Close](https://github.com/DoSomething/longshot/wiki/Launching-&-Closing-Scholarships)
 * [Troubleshooting](https://github.com/DoSomething/longshot/wiki/Troubleshooting)
