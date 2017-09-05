@@ -1,13 +1,14 @@
 There are some settings that apply to the whole site, and there are some that have to be setup for each individual scholarship. These are the scholarship settings. To get to the scholarship settings, visit `admin/scholarship`. Here, you can edit the current scholarship, create a new scholarship, or choose a scholarship from the list to edit.
 
-_Scholarship Title_
+**Scholarship Title**
+The title of the scholarship. This is the title that will appear in the list of scholarships at `admin/scholarship`.
+
+**Description**
 
 
-Description
+**Address emails are sent from**
 
-Address emails are sent from:
-
-Name emails are sent from:
+**Name emails are sent from**
 
 Scholarship Amount $:
 
