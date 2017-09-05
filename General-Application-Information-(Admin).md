@@ -9,9 +9,10 @@
 
 # Application Statuses
 **Submitted**
-    - The applicant has filled out their application AND has submitted it for review (not saved as a draft).
-    - The applicant cannot make any changes to their application after this point (but admins may).
+* The applicant has filled out their application AND has submitted it for review (not saved as a draft).
+* The applicant cannot make any changes to their application after this point (but admins may).
 
-**Completed** 
-    - Application is submitted AND the minimum number of recommendations have been filled out by recommenders.
-    - Only completed applications may be rated by admins.
+**Completed**
+* Application is submitted AND the minimum number of recommendations have been filled out by recommenders.
+    - The minimum number of recommendations is a scholarship specific setting, more details TODO LINK TO SCHOLARSHIP SETTING PAGE HERE
+* Only completed applications may be rated by admins.
