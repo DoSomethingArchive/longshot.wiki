@@ -95,3 +95,20 @@
 **Group email title**: yes_applicants
 
 - Name, gender, state, zip, race, activities, link to application of applicants rated "yes."
+
+***
+
+### Exports with no emails
+These exports are to be downloaded only.
+
+**Export title**: Demographic Data
+
+- First name, last name, city, state, zip, gender, school, how they heard about the scholarship, test type and score, gpa, race from all users. If we do not have data for a user for a particular column it is left blank.
+
+**Export title**: Yes Applicants Full Data
+
+- Every piece of information the user and their recommenders filled out. The full user data, profile, application, and recommendations. By default, there are columns for 4 recommendations because that is the maximum number that any user could have. Any unused recommendations are blank.
+
+**Export title**: All Applicants Full Data
+
+- Same as "Yes Applicants Full Data" but also includes an additional column "Rating" for the yes/no/maybe rating given to the user by admins. Any columns for data that the user has not filled out are left blank. This includes all applicants in the system who have started the process. This does NOT include nominees who never came to the site to create an account.
