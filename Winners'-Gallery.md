@@ -1,0 +1,20 @@
+If you choose to use the winners' gallery, you will see a grid of the winners from the most recent scholarship on the [winners announced date](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings#winners-announced-date). Please note that the winners' gallery does assume that the applicants are athletes and will include the answers to winners' participation question after "Sport(s):" (see below for an example). 
+
+You MUST complete the following steps to setup the gallery BEFORE the winners announced date.
+
+## Steps to Create the Winners' Gallery
+
+### Award the scholarship to all of the winners
+* For each winner, make sure their application is marked as "yes."
+* 🚨 Note that the GPA, city, state, and participation ([answers to this question](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings#participation-label)) are pulled from the applicant's scholarship. If you wish to alter the formatting of these or do something like change "JV Girls' Basketball" to "Basketball," you must do so BEFORE awarding the scholarship!
+* Scroll to the bottom of an applicant's page and click "award scholarship."
+    * Awarding the scholarship is used to mark the applicant as a winner internally and does not trigger any sort of notification to the applicant that they have won.
+
+### Fill out the winners' profiles
+* Go to `admin/winner` and select the current scholarship from the dropdown (otherwise you will be looking at a list of ALL winners from ALL scholarships).
+* Click on a winner's name to fill out their profile.
+    * Upload a SQUARE photo. It's important that all of the photos are square or the same dimensions so that the gallery grid will not get thrown off.
+
+## What it looks like
+This is what you will see when you click into one of the winners in the gallery:
+![one of the winners in the gallery](https://user-images.githubusercontent.com/4240292/30171583-6888520c-93c0-11e7-8a04-42910dae8ce2.png)
