@@ -3,6 +3,7 @@
     * [General](https://github.com/DoSomething/longshot/wiki/General-Application-Information-(Admin))
     * [Applicant Flow](https://github.com/DoSomething/longshot/wiki/Applicant-Flow)
 * Scholarship Setup
+    * [Scholarship Settings](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings)
     * [Helper Text](https://github.com/DoSomething/longshot/wiki/Editing-Helper-Text-on-the-Scholarship-(Admin))
 * Data & Emails
     * [Email Tokens](https://github.com/DoSomething/longshot/wiki/Email-Tokens)
