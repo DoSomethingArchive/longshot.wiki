@@ -1,8 +1,8 @@
-If you choose to use the winners' gallery, you will see a grid of the winners from the most recent scholarship on the [winners announced date](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings#winners-announced-date). Please note that the winners' gallery does assume that the applicants are athletes and will include the answers to winners' participation question after "Sport(s):" (see below for an example). 
+If you choose to use the winners gallery, you will see a grid of the winners from the most recent scholarship on the [winners announced date](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings#winners-announced-date). Please note that the winners' gallery does assume that the applicants are athletes and will include the answers to winners' participation question after "Sport(s):" (see below for an example). 
 
 You MUST complete the following steps to setup the gallery BEFORE the winners announced date.
 
-## Steps to Create the Winners' Gallery
+## Steps to Create the Winners Gallery
 
 ### Award the scholarship to all of the winners
 * For each winner, make sure their application is marked as "yes."
