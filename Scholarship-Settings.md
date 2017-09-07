@@ -1,55 +1,105 @@
 There are some settings that apply to the whole site, and there are some that have to be setup for each individual scholarship. These are the scholarship settings. To get to the scholarship settings, visit `admin/scholarship`. Here, you can edit the current scholarship, create a new scholarship, or choose a scholarship from the list to edit.
 
 **Scholarship Title**
-The title of the scholarship. This is the title that will appear in the list of scholarships at `admin/scholarship`.
+
+The title of the scholarship. This is the title that will appear in the list of scholarships at `admin/scholarship`. This is internal facing.
 
 **Description**
 
+A brief description of the scholarship. This is internal facing.
 
 **Address emails are sent from**
 
+This is the address that almost all emails come from. The only emails that do NOT use this address are password reset emails, which use `EMAIL_ADDRESS` in the `.env` file. To update the password reset email address, post a message in [#scholarships-app](https://dosomething.slack.com/messages/C03T8SDMW).
+
 **Name emails are sent from**
 
-Scholarship Amount $:
+This is the name that almost all emails come from. The only emails that do NOT use this name are password reset emails, which use `EMAIL_NAME` in the `.env` file. To update the password reset email name, post a message in [#scholarships-app](https://dosomething.slack.com/messages/C03T8SDMW).
 
-Application Start date:
+**Scholarship Amount $:**
 
-Application End date:
+The amount that the scholarship is for. This is internal facing.
 
-Nomination End date:
+**Application Start date:**
 
-Winners Announced Date:
+The date that the application opens. This is the date that visitors to the site will be able to create an account and begin their application process. No accounts may be created prior to this date.
 
-Minimum Age:
+**Application End date:**
 
-Maximum Age:
+The date that the application returns to the closed state. At this time, no new applications may be started.
 
-Minimum number of Recommendations:
+**Nomination End date:**
 
-Maximum number of Recommendations :
+When the nomination period ends. Nominations should be submitted prior to this date.
 
-GPA Minimum :
+**Winners Announced Date:**
 
-Accomplishments Label:
+This is the date that the winner's gallery switches over to reveal the winners from the last scholarship that closed.
 
-Activities Label:
+**Minimum Age:**
 
-Participation Label:
+Minimum age of an applicant. This is internal facing.
 
-Essay 1 Label:
+**Maximum Age:**
 
-Essay 2 Label:
+Maximum age of an applicant. This is internal facing.
 
- Allow applicants to upload images
+**Minimum number of Recommendations:**
 
-Recommendation Rank Character Label:
+An applicant needs at least this number of completed recommendations for their application to be able to be marked as "completed."
 
-Recommendation Rank Additional Label:
+**Maximum number of Recommendations :**
 
-Recommendation Essay 1 Label:
+An applicant can optionally have up to this many recommendations filled out.
 
- Display optional recommendation question
+**GPA Minimum :**
 
-Recommendation Optional Question Label:
+The minimum acceptable GPA. Applicants who submit their app with a GPA lower than this number will automatically be marked as "no." This is internal facing.
 
-Hear about this options (comma seperated list)
+**Accomplishments Label:**
+
+"Accomplishments" is merely a suggestion. This is the first question on the application and is displayed with a text area box.
+
+**Activities Label:**
+
+"Activities" is merely a suggestion. This is the fifth question on the application and is displayed with a text area box. It follows the accomplishments question, GPA, test type, and test score.
+
+**Participation Label:**
+
+"Participation" is merely a suggestion. This is the sixth question on the application and is displayed with a text area box.
+
+**Essay 1 Label:**
+
+This is the seventh question on the application and is displayed with a text area box.
+
+**Essay 2 Label:**
+
+This is the eighth question on the application and is displayed with a text area box.
+
+**Allow applicants to upload images**
+
+If checked, there will be a file uploader on the application and applicants will be able to optionally upload images. Only check this box if you are going to use the images.
+
+**Recommendation Rank Character Label:**
+
+This is the first question the recommender will answer. They will rank the applicant based on the question using a dropdown menu with choices of: Top 10%, Top 25%, Top 50%, Bottom 50%, Bottom 25%, Bottom 10%.
+
+**Recommendation Rank Additional Label:**
+
+This is another question like the one above.
+
+**Recommendation Essay 1 Label:**
+
+This is an essay question that the recommender will answer about the applicant.
+
+**Display optional recommendation question**
+
+Whether or not to display an additional recommendation question. If checked, the below question will appear with a smaller text box.
+
+**Recommendation Optional Question Label:**
+
+The label to appear with the smaller text box. This must be filled in if the above box is checked.
+
+**Hear about this options (comma separated list)**
+
+The final question on the application is "How did you hear about this scholarship? (optional)." This question is ALWAYS optional. The items in your comma separated list will make up the dropdown options.
