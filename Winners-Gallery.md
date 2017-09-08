@@ -15,6 +15,6 @@ You MUST complete the following steps to setup the gallery BEFORE the winners an
 * Click on a winner's name to fill out their profile.
     * Upload a SQUARE photo. It's important that all of the photos are square or the same dimensions so that the gallery grid will not get thrown off.
 
-## What it looks like
+## What It Looks Like
 This is what you will see when you click into one of the winners in the gallery:
 ![one of the winners in the gallery](https://user-images.githubusercontent.com/4240292/30171583-6888520c-93c0-11e7-8a04-42910dae8ce2.png)
