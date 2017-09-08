@@ -1,4 +1,4 @@
-# Application Process
+# Application Parts
 
 1. **Account**
     - An applicant creates an account. This is where they enter their name, email address, and password.
@@ -6,6 +6,10 @@
     - An applicant fills out their profile. This is the page where they enter their birthday, phone number, address, gender, race, school, and current grade.
 3. **Application**
     - The meat and potatoes. This is where the applicant fills out their essays, test score, and how they heard about the scholarship.
+4. **Recommendation Request**
+    - Applicants fill out a form with information about their recommenders which triggers an email to be sent to the recommenders.
+5. **Recommendation Form**
+    - The form that a recommender fills out for an applicant.
 
 # Application Statuses
 **Submitted**
