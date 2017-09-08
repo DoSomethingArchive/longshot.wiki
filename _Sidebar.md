@@ -1,6 +1,6 @@
 **Admin Pages**
 * Application
-    * [General](https://github.com/DoSomething/longshot/wiki/General-Application-Information-(Admin))
+    * [Parts & Statuses](https://github.com/DoSomething/longshot/wiki/General-Application-Information-(Admin))
     * [Applicant Flow](https://github.com/DoSomething/longshot/wiki/Applicant-Flow)
 * Scholarship Setup
     * [Scholarship Settings](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings)
