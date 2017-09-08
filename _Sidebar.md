@@ -4,8 +4,9 @@
     * [Applicant Flow](https://github.com/DoSomething/longshot/wiki/Applicant-Flow)
 * Scholarship Setup
     * [Scholarship Settings](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings)
-    * [Helper Text](https://github.com/DoSomething/longshot/wiki/Editing-Helper-Text-on-the-Scholarship-(Admin))
     * [Winners Gallery](https://github.com/DoSomething/longshot/wiki/Winners-Gallery)
+* General Settings
+    * [Helper Text](https://github.com/DoSomething/longshot/wiki/Help-Text)
 * Data & Emails
     * [Email Tokens](https://github.com/DoSomething/longshot/wiki/Email-Tokens)
     * [Group Emails & Exports](https://github.com/DoSomething/longshot/wiki/Group-Emails-and-CSV-Exports-(Admin))
