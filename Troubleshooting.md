@@ -1,4 +1,4 @@
-## Toubleshooting
+## Troubleshooting
 
 If you run into the `No input file specified` error, then it's likely an issue with the path declarations in the **Homestead.yml** file.
 
