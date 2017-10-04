@@ -10,6 +10,7 @@
 * Data & Emails
     * [Email Tokens](https://github.com/DoSomething/longshot/wiki/Email-Tokens)
     * [Group Emails & Exports](https://github.com/DoSomething/longshot/wiki/Group-Emails-and-CSV-Exports-(Admin))
+    * [Password Reset](https://github.com/DoSomething/longshot/wiki/Password-Reset)
 * Users
     * [Types of Users](https://github.com/DoSomething/longshot/wiki/Types-of-Users-(Admin))
 * Testing
