@@ -2,7 +2,7 @@ Keep in mind that admins can always use the "whitelabel" link in #scholarships-a
 
 **Steps to Launch:**
 
-1. Deploy latest code to the production instance for the scholarship that is launching.
+1. Deploy latest code to the production instance for all instances. This will help us regulate the environments.
     - Head to the Wercker page for Longshot
     - Click into the latest deploy to Whitelabel
     - Using the "Actions" dropdown, choose which environment to deploy to next and deploy
