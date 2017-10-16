@@ -16,6 +16,8 @@
     * [Types of Users](https://github.com/DoSomething/longshot/wiki/Types-of-Users-(Admin))
 * Testing
     * [Testing Environment](https://github.com/DoSomething/longshot/wiki/Viewing-the-Scholarship-App-for-Testing)
+* Admin Troubleshooting
+    * [FAQs](https://github.com/DoSomething/longshot/wiki/FAQs)
 
 **Technical Pages**
 * [Scholarship Launch & Close](https://github.com/DoSomething/longshot/wiki/Launching-&-Closing-Scholarships)
