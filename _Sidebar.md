@@ -8,6 +8,7 @@
 * General Settings
     * [Helper Text](https://github.com/DoSomething/longshot/wiki/Help-Text)
     * [Footer](https://github.com/DoSomething/longshot/wiki/Footer)
+    * [Header](https://github.com/DoSomething/longshot/wiki/Header)
 * Data & Emails
     * [Email Tokens](https://github.com/DoSomething/longshot/wiki/Email-Tokens)
     * [Group Emails & Exports](https://github.com/DoSomething/longshot/wiki/Group-Emails-and-CSV-Exports-(Admin))
