@@ -112,3 +112,5 @@ These exports are to be downloaded only.
 **Export title**: All Applicants Full Data
 
 - Same as "Yes Applicants Full Data" but also includes an additional column "Rating" for the yes/no/maybe rating given to the user by admins. Any columns for data that the user has not filled out are left blank. This includes all applicants in the system who have started the process. This does NOT include nominees who never came to the site to create an account.
+
+**Note**: Exports should be fairly clean with data matching in rows. The Yes and All Applicants Full Data queries flatten the data and replaces tabs and newlines with spaces and replaces commas with ;  - scroll through the entire query to see more details on this!
