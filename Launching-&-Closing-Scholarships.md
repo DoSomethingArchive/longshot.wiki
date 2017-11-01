@@ -10,7 +10,7 @@ Keep in mind that admins can always use the "whitelabel" link in [#scholarships-
     - Be in this directory: `/var/www/scholarship-application-app/current` (if you end up in one of the releases folders when you switch users, that is okay too)
     - Be the `dosomething` user
     - Run this:
-        - php artisan backup:run
+        - `php artisan backup:run`
         - This will send a backup to AWS and will save a local backup as well. The local backup will be in `storage/app/{sitename}` and will the titled with today's date
 3. Run the artisan command to delete all of last year's applications, nominations, profiles, races, ratings, recommendations, recommendation tokens, and users (this does not affect the winner's gallery and will maintain existing admins)
     - `php artisan wipe:applicants`
