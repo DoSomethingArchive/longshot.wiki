@@ -7,10 +7,25 @@ Keep in mind that admins can always use the "whitelabel" link in [#scholarships-
     - Click into the latest deploy to Whitelabel
     - Using the "Actions" dropdown, choose which environment to deploy to next and deploy
 2. Back up the database
+    - Be in this directory: `/var/www/scholarship-application-app/current` (if you end up in one of the releases folders when you switch users, that is okay too)
+    - Be the `dosomething` user
+    - Run this:
+        - php artisan backup:run
+        - This will send a backup to AWS and will save a local backup as well. The local backup will be in `storage/app/{sitename}` and will the titled with today's date
 3. Run the artisan command to delete all of last year's applications, nominations, profiles, races, ratings, recommendations, recommendation tokens, and users (this does not affect the winner's gallery and will maintain existing admins)
     - `php artisan wipe:applicants`
 4. Turn on the queue to send emails
-    - I believe the `php /var/www/scholarship-application-app/current/artisan queue:work --daemon --sleep=5 --tries=1` command is used
+    - Run this:
+        - `/usr/bin/python /usr/local/bin/supervisord` (you might need to run with `sudo`
+    - To see that the queue is running, run this:
+        - `ps aux | grep queue`
+        - You should see this process:
+```
+root      3863  0.3  0.7 289408 29024 ?        S    15:35   0:00 php /var/www/scholarship-application-app/current/artisan queue:work --daemon --sleep=5 --tries=1
+```
+
+DB Refreshes
+- Just run a SQL dump from the production database and use that to overwrite the data in Whitelabel.
 
 **Steps to Close:**
 
