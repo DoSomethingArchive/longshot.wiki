@@ -7,6 +7,7 @@
 **Group email title**: submitted_blank_rec 
 
 - Applicants who have submitted their application and asked for at least one recommendations, but the minimum number of recommendations has not been filled out yet.
+- Can include applicants who are also nominees.
 
 ***
 
@@ -15,6 +16,7 @@
 **Group email title**: submitted_no_rec
 
 - Applicants who have submitted their application and have not asked for any recommendations yet.
+- Can include applicants who are also nominees.
 
 ***
 
@@ -23,6 +25,7 @@
 **Group email title**: incomplete_apps
 
 - Applicants who have started the application portion of the process, but have not submitted it yet.
+- Can include applicants who are also nominees.
 
 ***
 
@@ -39,6 +42,7 @@
 **Group email title**: completed_apps
 
 - Applicants with an application status of completed.
+- Can include applicants who are also nominees.
 
 ***
 
@@ -79,6 +83,7 @@
 **Group email title**: completed_apps_by_first_and_email
 
 - First name and email address of applicants whose application is completed.
+- Can include applicants who are also nominees.
 
 ***
 
@@ -87,6 +92,7 @@
 **Group email title**: incomplete_apps_by_first_and_email
 
 - First name and last name of applicants with submitted but not completed applications.
+- Can include applicants who are also nominees.
 
 ***
 
@@ -95,6 +101,7 @@
 **Group email title**: yes_applicants
 
 - Name, gender, state, zip, race, activities, link to application of applicants rated "yes."
+- Can include applicants who are also nominees, if they are also marked as "yes."
 
 ***
 
