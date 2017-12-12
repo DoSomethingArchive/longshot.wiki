@@ -10,4 +10,4 @@ Log into the app and navigate to Applications. Find the scholarship applicant yo
 ### Q: I'm looking for the recommendation link - how do I get that?
 You'll need to know the email address of the recommender. First log into the app, click Applications, and find the applicant. Click their name. Scroll down and you can find the recommender's email address.
 
-Now, use this email address and log into Mandrill (login information in LastPass). Search for them in Outbound messages. You might need to change the time frame to 60 or 90 days. Look for the appropriate recommender email and click "View Content." You can now copy and paste the recommendation link.
+Now, use this email address and log into Mandrill (login information in LastPass). Search for them in Outbound messages. You might need to change the time frame to 30 days. Look for the appropriate recommender email and click "View Content." You can now copy and paste the recommendation link.
