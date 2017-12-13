@@ -42,7 +42,7 @@ The date that the application opens. This is the date that visitors to the site 
 
 ### Application End date
 
-The date that the application returns to the closed state. At this time, no new applications may be started.
+The date that the application returns to the closed state. At this time, no new applications may be started. This date is internal facing.
 
 ***
 
