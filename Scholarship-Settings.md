@@ -120,7 +120,7 @@ This is the eighth question on the application and is displayed with a text area
 
 ### Extra Questions
 
-There are five extra questions that admins may choose to include or not. The admins simply input their additional questions into the extra question fields (they may use none, some, or all). Then, the added questions show up to the applicants. If the admin does not fill out any of the extra question boxes, no extra questions will show up to the applicants. The questions will be mandatory for the applicants to answer.
+There are five extra questions that admins may choose to include or not. The admins simply input their additional questions into the extra question fields (they may use none, some, or all). Then, the added questions show up to the applicants between the test score question and the activities question. If the admin does not fill out any of the extra question boxes, no extra questions will show up to the applicants. The questions will be mandatory for the applicants to answer.
 
 ***
 
