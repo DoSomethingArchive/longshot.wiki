@@ -12,11 +12,11 @@ Keep in mind that admins can always use the "whitelabel" link in [#scholarships-
     - Run this:
         - `php artisan backup:run`
         - This will send a backup to AWS and will save a local backup as well. The local backup will be in `storage/app/{sitename}` and will the titled with today's date
-3. Run the artisan command to delete all of last year's applications, nominations, profiles, races, ratings, recommendations, recommendation tokens, and users (this does not affect the winner's gallery and will maintain existing admins)
+3. Download all the CSVs from last year in case someone ends up needing them later. Run the artisan command to delete all of last year's applications, nominations, profiles, races, ratings, recommendations, recommendation tokens, and users (this does not affect the winner's gallery and will maintain existing admins)
     - `php artisan wipe:applicants`
 4. Turn on the queue to send emails
     - Run this:
-        - `/usr/bin/python /usr/local/bin/supervisord` (you might need to run with `sudo`
+        - `/usr/bin/python /usr/local/bin/supervisord` (you might need to run with `sudo`)
     - To see that the queue is running, run this:
         - `ps aux | grep queue`
         - You should see this process:
