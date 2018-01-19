@@ -18,5 +18,5 @@
 
 **Completed**
 * Application is submitted AND the minimum number of recommendations have been filled out by recommenders.
-    - The minimum number of recommendations is a scholarship specific setting, more details TODO LINK TO SCHOLARSHIP SETTING PAGE HERE
+    - The minimum number of recommendations is a scholarship specific setting, more details can be found [here](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings#minimum-number-of-recommendations).
 * Only completed applications may be rated by admins.
