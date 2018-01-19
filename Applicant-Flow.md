@@ -2,6 +2,7 @@
 **1. Account Creation**
 
 The applicant visits the site and either hits "Apply" in the top right corner OR hits the "Start Application" button that most of the apps are configured to display when there is an open scholarship. The applicant fills out this form and confirms their eligibility:
+![account creation form](https://user-images.githubusercontent.com/4240292/35173857-03470dae-fd3b-11e7-9e1b-186087141bf8.png)
 
 **2. Profile Creation**
 
