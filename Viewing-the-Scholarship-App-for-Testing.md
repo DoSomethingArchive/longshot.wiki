@@ -9,3 +9,4 @@ If you want to view the scholarship for testing, you can!
 * Whitelabel DOES send emails, so please don’t fill out an application as the admin user
 * Only use the admin account for viewing the admin interface
 * If you want to test the application flow as a user, make a new account with your email address
+* If you need to create a large amount of users to test reviewing as an admin, please post a message in [#scholarships-app](https://dosomething.slack.com/messages/C03T8SDMW) and we can automatically create test applications for you.
