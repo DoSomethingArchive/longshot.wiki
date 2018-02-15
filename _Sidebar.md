@@ -19,6 +19,7 @@
     * [Testing Environment](https://github.com/DoSomething/longshot/wiki/Viewing-the-Scholarship-App-for-Testing)
 * Admin Troubleshooting
     * [FAQs](https://github.com/DoSomething/longshot/wiki/FAQs)
+    * [Formatting Tips](https://github.com/DoSomething/longshot/wiki/Formatting-Tips)
 
 **Technical Pages**
 * [Scholarship Launch & Close](https://github.com/DoSomething/longshot/wiki/Launching-&-Closing-Scholarships)
