@@ -28,9 +28,9 @@ This information is editable: ![](https://user-images.githubusercontent.com/2658
 2. Click on `Pages` in the top navigation 
 3. Click on the static page titled `Home`
 4. Upload your hero image for the banner
-5. Add a Block, "Call to Action"
+5. Add a Block, "Call to Action" -- if it's already there, just edit the text!
 ![](https://user-images.githubusercontent.com/2658867/39214179-996c65fe-47e1-11e8-8d87-49c75968fc7d.png)
-6. Add a Block, "Introduction"
+6. Add a Block, "Introduction" -- if it's already there, just edit the text!
 ![](https://user-images.githubusercontent.com/2658867/39214205-af4a1808-47e1-11e8-85cf-f7d276320823.png)
 
 The "**YYYY-YYYY Class**" is pulled in automatically and it uses the scholarship period which is based on the application start date and the winners announced date.
