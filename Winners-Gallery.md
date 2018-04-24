@@ -20,3 +20,17 @@ You MUST complete the following steps to setup the gallery BEFORE the winners an
 ## What It Looks Like
 This is what you will see when you click into one of the winners in the gallery:
 ![one of the winners in the gallery](https://user-images.githubusercontent.com/4240292/30171583-6888520c-93c0-11e7-8a04-42910dae8ce2.png)
+
+## Updating the Homepage of the Footlocker Scholarship
+This information is editable: ![](https://user-images.githubusercontent.com/2658867/39214082-51217e74-47e1-11e8-8b92-d644be9f19fa.png)
+
+1. Log into the Footlocker Admin Scholarship
+2. Click on `Pages` in the top navigation 
+3. Click on the static page titled `Home`
+4. Upload your hero image for the banner
+5. Add a Block, "Call to Action"
+![](https://user-images.githubusercontent.com/2658867/39214179-996c65fe-47e1-11e8-8d87-49c75968fc7d.png)
+6. Add a Block, "Introduction"
+![](https://user-images.githubusercontent.com/2658867/39214205-af4a1808-47e1-11e8-85cf-f7d276320823.png)
+
+The "*YYYY-YYYY Class*" is pulled in automatically and it uses the scholarship period which is based on the application start date and the winners announced date.
