@@ -8,7 +8,7 @@ You MUST complete the following steps to setup the gallery BEFORE the winners an
 
 ### Award the Scholarship To All Of the Winners
 * For each winner, make sure their application is marked as "yes."
-* 🚨 Note that the GPA, city, state, and participation ([answers to this question](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings#participation-label)) are pulled from the applicant's scholarship. If you wish to alter the formatting of these or do something like change "JV Girls' Basketball" to "Basketball," you must do so BEFORE awarding the scholarship!
+* 🚨 Note that the GPA, city, state, and participation ([answers to this question](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings#participation-label)) are pulled from the applicant's scholarship. If you wish to alter the formatting of these or do something like change "JV Girls' Basketball" to "Basketball," you must do so BEFORE awarding the scholarship! (If you do not and need to make a change after the fact, you will need to revoke the scholarship and re-award. Any other data added to that winner like image and bio will be lost.)
 * Scroll to the bottom of an applicant's page and click "award scholarship."
     * Awarding the scholarship is used to mark the applicant as a winner internally and does not trigger any sort of notification to the applicant that they have won.
 
