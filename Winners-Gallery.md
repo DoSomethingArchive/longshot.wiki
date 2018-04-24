@@ -33,4 +33,4 @@ This information is editable: ![](https://user-images.githubusercontent.com/2658
 6. Add a Block, "Introduction"
 ![](https://user-images.githubusercontent.com/2658867/39214205-af4a1808-47e1-11e8-85cf-f7d276320823.png)
 
-The "*YYYY-YYYY Class*" is pulled in automatically and it uses the scholarship period which is based on the application start date and the winners announced date.
+The "**YYYY-YYYY Class**" is pulled in automatically and it uses the scholarship period which is based on the application start date and the winners announced date.
