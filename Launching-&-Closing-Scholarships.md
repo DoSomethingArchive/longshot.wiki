@@ -16,7 +16,7 @@ Keep in mind that admins can always use the "whitelabel" link in [#scholarships-
     - `php artisan wipe:applicants`
 4. Turn on the queue to send emails
     - Run this:
-        - `/usr/bin/python /usr/local/bin/supervisord` (you might need to run with `sudo`)
+        - `sudo service supervisor restart`
     - To see that the queue is running, run this:
         - `ps aux | grep queue`
         - You should see this process:
