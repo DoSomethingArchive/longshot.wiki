@@ -162,4 +162,4 @@ The label to appear with the smaller text box. This must be filled in if the abo
 
 ### Hear about this options (comma separated list)
 
-The final question on the application is "How did you hear about this scholarship? (optional)." This question is ALWAYS optional. The items in your comma separated list will make up the dropdown options.
+The final question on the application is "How did you hear about this scholarship?." This question is ALWAYS required. The items in your comma separated list will make up the dropdown options.
