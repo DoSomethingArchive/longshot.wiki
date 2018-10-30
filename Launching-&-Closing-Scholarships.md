@@ -6,12 +6,14 @@ Keep in mind that admins can always use the "whitelabel" link in [#scholarships-
     - Head to the Wercker page for Longshot
     - Click into the latest deploy to Whitelabel
     - Using the "Actions" dropdown, choose which environment to deploy to next and deploy
-2. Back up the database
-    - Be in this directory: `/var/www/scholarship-application-app/current` (if you end up in one of the releases folders when you switch users, that is okay too)
-    - Be the `dosomething` user
-    - Run this:
-        - `php artisan backup:run`
-        - This will send a backup to AWS and will save a local backup as well. The local backup will be in `storage/app/{sitename}` and will the titled with today's date
+2. Back up the database using RDS
+    - Login to AWS
+    - Go to RDS
+    - Click "Instances" in the sidebar
+    - Select the instance that you want to back up
+    - At the top, click the "Instance actions" dropdown and select "Take snapshot"
+    - Enter a name (starting with a letter) for your snapshot and submit
+    - Make sure the snapshot finishes and is showing up on the "Snapshots" page
 3. Download all the CSVs from last year in case someone ends up needing them later. Run the artisan command to delete all of last year's applications, nominations, profiles, races, ratings, recommendations, recommendation tokens, and users (this does not affect the winner's gallery and will maintain existing admins)
     - `php artisan wipe:applicants`
 4. Turn on the queue to send emails
