@@ -4,6 +4,7 @@
     * [Applicant Flow](https://github.com/DoSomething/longshot/wiki/Applicant-Flow)
 * Scholarship Setup
     * [Scholarship Settings](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings)
+    * [Test Email Sends](https://github.com/DoSomething/longshot/wiki/Test-Emails-are-Sending)
     * [Winners Gallery](https://github.com/DoSomething/longshot/wiki/Winners-Gallery)
 * General Settings
     * [Helper Text](https://github.com/DoSomething/longshot/wiki/Help-Text)
