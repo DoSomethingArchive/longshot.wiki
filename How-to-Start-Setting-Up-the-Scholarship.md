@@ -1,0 +1,1 @@
+Once you've gotten the green light that the production site is ready for this year's content, you can add all of your content to this site. Once you're done, notify the developers in the Slack channel and they can copy all of that content to white label, where you'll be able to open the scholarship and test that everything looks good.
