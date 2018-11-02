@@ -3,6 +3,7 @@
     * [Parts & Statuses](https://github.com/DoSomething/longshot/wiki/General-Application-Information-(Admin))
     * [Applicant Flow](https://github.com/DoSomething/longshot/wiki/Applicant-Flow)
 * Scholarship Setup
+    * [How to Start Setting Up Your Scholarship](https://github.com/DoSomething/longshot/wiki/How-to-Start-Setting-Up-the-Scholarship)
     * [Scholarship Settings](https://github.com/DoSomething/longshot/wiki/Scholarship-Settings)
     * [Test Email Sends](https://github.com/DoSomething/longshot/wiki/Test-Emails-are-Sending)
     * [Winners Gallery](https://github.com/DoSomething/longshot/wiki/Winners-Gallery)
