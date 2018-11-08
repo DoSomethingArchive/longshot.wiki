@@ -14,3 +14,6 @@ You'll need to know the email address of the recommender. First log into the app
 
 ### Q: Is there a safe place I can mess around with the site?
 Yes! We have a test site just for this. Details are [here](https://github.com/DoSomething/longshot/wiki/Viewing-the-Scholarship-App-for-Testing).
+
+### Q: Users are reporting password reset issues, what's going on?!
+Likely, they've requested too many password reset links and they're clicking on an expired link! They need to use the most recent password reset link. The best instructions to them is to make the password reset request once and then wait for that email. If they've only requested one password reset link but they've waited too long to use it, they'll need to request another one. [More on this here.](https://github.com/DoSomething/longshot/wiki/Password-Reset)
