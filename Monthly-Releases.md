@@ -1,6 +1,9 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates specific to the Longshot app. 
 
+## November 2018
+- Configured application to run on Heroku – added support for S3 storage (instead of EC2 instance’s filesystem), SQS as a production queue driver, configured New Relic, and updated to run on PHP 7.1 (from 7.0).
+
 ## September 2018
 - Added failed jobs table migration
 
