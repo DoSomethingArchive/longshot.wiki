@@ -29,6 +29,11 @@ root      3863  0.3  0.7 289408 29024 ?        S    15:35   0:00 php /var/www/sc
 DB Refreshes
 - Just run a SQL dump from the production database and use that to overwrite the data in Whitelabel.
 
+**Coverage**
+1. Make sure that Ghost Inspector (or similar) is running and piping into the appropriate Slack channel that checks that the site is up.
+2. Make sure that the open and close dates are set on the Tech Dates calendar. Additionally, block off a few days before and after each of these dates to be around for any technical issues.
+
+
 **Steps to Close:**
 
 1. Admins set all the dates of when nominations and applications close. At that time, the app will automatically disable new applications or nominations from being submitted. The option to do these things will disappear from the homepage.
