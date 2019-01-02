@@ -26,3 +26,4 @@
 **Technical Pages**
 * [Scholarship Launch & Close](https://github.com/DoSomething/longshot/wiki/Launching-&-Closing-Scholarships)
 * [Troubleshooting](https://github.com/DoSomething/longshot/wiki/Troubleshooting)
+* [User Deletion](https://github.com/DoSomething/longshot/wiki/Deleting-Users)
