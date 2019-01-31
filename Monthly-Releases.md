@@ -1,6 +1,10 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates specific to the Longshot app. 
 
+## January 2019
+- Fix for bug where the `$user` variable in the "update application" route was undefined, and so users were unable to upload files to an existing app.
+- Fixed builds for this longshot, which were [failing](https://dashboard.heroku.com/apps/longshot-qa/activity/builds/ad305580-60e1-4a39-9c9a-6738986ff585) because of an issue with Gulp introduced in Node 10.15.0. By pinning to the [previously working](https://dashboard.heroku.com/apps/longshot-qa/activity/builds/69196f81-a52b-4b2a-a7cf-af631bebaa7f) Node LTS version (10.14.1), builds [are back to "green"](https://dashboard.heroku.com/apps/longshot-qa/activity/releases/80354e64-a251-4429-9323-4673717a735e).
+
 ## December 2018
 - Increases timeout for queue processing to 240 seconds to avoid timeout for group email jobs.
 
